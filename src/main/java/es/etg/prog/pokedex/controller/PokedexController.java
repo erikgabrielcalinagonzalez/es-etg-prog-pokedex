@@ -1,0 +1,19 @@
+package es.etg.prog.pokedex.controller;
+
+
+import es.etg.prog.pokedex.view.PokedexView;
+
+public class PokedexController {
+    private PokedexView pokedexView;
+
+    public PokedexController(PokedexView pokedexView) {
+        this.pokedexView = pokedexView;
+    }
+    
+    public void init(){
+
+        pokedexView.mostrarMenu();
+    }
+
+    
+}
