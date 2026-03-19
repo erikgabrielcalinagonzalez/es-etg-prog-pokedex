@@ -18,23 +18,36 @@ public class PokedexView {
 
             System.out.print("Escoja una opcion:");
             sc = new Scanner(System.in);
-            respuesta = sc.nextInt();
-            if (respuesta < 1) {
-                System.out.println("Escoga una opción adecuada.");
-
-            } else if (respuesta > 3) {
-                System.out.println("Escoga una opción adecuada.");
-
-            } else if (respuesta == 1) {
-                System.out.print("Diga nombre de pokemon:");
-                System.out.println(leerString());
-
-            } else if (respuesta == 2) {
-                System.out.print("Diga numero de pokedex: ");
-                System.out.println(leerEntero());
-
-            } else if (respuesta == 3) {
-                salir = true;
+            try {
+                respuesta = sc.nextInt();
+            } catch (Exception e) {
+                System.out.println("ERROR Escoja con un nuemro.");
+            }
+            
+            switch (respuesta) {
+                case 1:
+                    try {
+                        System.out.print("Diga nombre de pokemon:");
+                        System.out.println(leerString());
+                    } catch (Exception e) {
+                        System.out.println("ERROR De un nombre valido.");
+                    }
+                    
+                    break;
+                case 2:
+                    try {
+                        System.out.print("Diga numero de pokedex: ");
+                        System.out.println(leerEntero());
+                    } catch (Exception e) {
+                        System.out.println("ERROR De un numero valido.");
+                    }
+                    
+                    break;
+                case 3:
+                    salir = true;
+                    break;
+                default:
+                    break;
             }
         }
     }
