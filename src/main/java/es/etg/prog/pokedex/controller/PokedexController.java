@@ -12,11 +12,13 @@ public class PokedexController {
     
     public void init(){
         boolean salir = false;
+        int opcion;
 
         while (!salir) {
             pokedexView.mostrarMenu();
-            switch (pokedexView.leerEntero()){
-                
+            opcion = pokedexView.leerEntero();
+            switch (opcion){
+                case pokedexView.O
             }
         }
         
