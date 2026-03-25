@@ -11,8 +11,15 @@ public class PokedexController {
     }
     
     public void init(){
+        boolean salir = false;
 
-        pokedexView.mostrarMenu();
+        while (!salir) {
+            pokedexView.mostrarMenu();
+            switch (pokedexView.leerEntero()){
+                
+            }
+        }
+        
     }
 
     
